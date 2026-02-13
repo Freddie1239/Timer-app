@@ -12,15 +12,14 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: transparent;
+  background-color: #4a70cc;  /* blue to fill outside the app */
   overflow: hidden;
 }
 
-/* ── MAIN CONTAINER — PNG fills entire window exactly ── */
 .app {
   position: relative;
-  width: 100vw;
-  height: 100vh;
+  width: 422px;        /* ← fixed width */
+  height: 384px;       /* ← fixed height */
   background-image: url('design.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
@@ -28,7 +27,7 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: space-evenly;
-  padding: 24px 20px;
+  padding: 16px 20px;
 }
 
 /* ── TITLE BOX ── */
