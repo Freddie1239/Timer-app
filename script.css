@@ -12,14 +12,14 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #4a70cc;  /* blue to fill outside the app */
+  background-color: #FFFFFF;  /* blue to fill outside the app */
   overflow: hidden;
 }
 
 .app {
   position: relative;
-  width: 422px;        /* ← fixed width */
-  height: 384px;       /* ← fixed height */
+  width: 422px;        
+  height: 384px;       
   background-image: url('design.png');
   background-size: 100% 100%;
   background-repeat: no-repeat;
