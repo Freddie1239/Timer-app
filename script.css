@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  overflow: hidden;
+}
+
+/* ── MAIN CONTAINER — PNG fills entire window exactly ── */
+.app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('design.png');
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 24px 20px;
+}
+
+/* ── TITLE BOX ── */
+.title-box {
+  background: white;
+  padding: 8px 40px;
+  filter: url(#jagged);
+  display: inline-block;
+  outline: 2.5px solid #111;
+  outline-offset: 1px;
+}
+
+.title-box span {
+  font-family: 'Irish Grover', cursive;
+  font-size: 1.3rem;
+  color: #111;
+  letter-spacing: 0.05em;
+}
+
+/* ── TIMER DISPLAY ── */
+#time-display {
+  font-family: 'Irish Grover', cursive;
+  font-size: 3.6rem;
+  color: transparent;
+  -webkit-text-stroke: 3px rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.05em;
+  transition: -webkit-text-stroke-color 0.3s;
+
+  margin-top: -10px; 
+  margin-left: -35px;
+}
+
+#time-display.running {
+  -webkit-text-stroke-color: rgba(255, 255, 255, 0.95);
+}
+
+#time-display.paused {
+  -webkit-text-stroke-color: rgba(245, 245, 245, 0.95);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { -webkit-text-stroke-color: rgba(255, 210, 50, 0.1); }
+}
+
+/* ── BUTTON ROW ── */
+.btn-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn {
+  font-family: 'Irish Grover', cursive;
+  font-size: 1rem;
+  color: #111;
+  background: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  min-width: 90px;
+  filter: url(#jagged);
+  outline: 2.5px solid #111;
+  outline-offset: 1px;
+  transition: background 0.12s, transform 0.1s;
+}
+
+.btn:hover {
+  background: #f0f0f0;
+  transform: scale(1.04);
+}
+
+.btn:active {
+  background: #ddd;
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}

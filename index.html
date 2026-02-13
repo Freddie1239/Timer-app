@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Timer</title>
+  <link rel="stylesheet" href="script.css"/>
+</head>
+<body>
+
+  <!-- SVG filter for jagged/torn paper effect -->
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="jagged" x="-15%" y="-30%" width="130%" height="160%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.065" numOctaves="4" seed="8" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="app">
+
+    <!-- Title badge -->
+    <div class="title-box">
+      <span>Your Life-span Timer</span>
+    </div>
+
+    <!-- Live timer display -->
+    <div id="time-display">- 0:00</div>
+
+    <!-- Buttons -->
+    <div class="btn-row">
+      <button id="btn-pause" class="btn" disabled>Pause</button>
+      <button id="btn-start" class="btn">Start</button>
+      <button id="btn-reset" class="btn">Reset</button>
+    </div>
+
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>
